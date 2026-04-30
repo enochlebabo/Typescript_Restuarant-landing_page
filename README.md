@@ -1,7 +1,7 @@
 
   # Restaurant Landing Page
 
-  This is a code bundle for Restaurant Landing Page. The original project is available at https://www.figma.com/design/wBEezmLBTNRhCdJK2yxUvT/Restaurant-Landing-Page.
+  This is a code bundle for Restaurant Landing Page. 
 
   ## Running the code
 
